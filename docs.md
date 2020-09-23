@@ -1,6 +1,6 @@
 # 무장 일람
 
-|:NAME:|:名:|:이름:|:YEAR OF BIRTH:|:BODY:|:INTELL:|:POWER:|:CHARISMA:|:LUCK:|:LOYALTY:|:NAVAL:|:MEN:|:EDIT:|
+|: NAME :|: 名 :|:이름:|:YEAR OF BIRTH:|:BODY:|:INTELL:|:POWER:|:CHARISMA:|:LUCK:|:LOYALTY:|:NAVAL:|:MEN:|:EDIT:|
 |------|---|----|---------------|------|--------|-------|----------|------|---------|-------|-----|------|
 | Bao Long | 鮑隆 | 포륭 | 162 | 85 | 27 | 45 | 27 | 32 | 51 | true | 1000 |  |
 | Bao Xin | 鮑信 | 포신 | 152 | 74 | 16 | 38 | 16 | 17 | 67 | false | 1700 |  |
